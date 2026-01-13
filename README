@@ -12,10 +12,10 @@ TenderBot is an end-to-end AI-powered chatbot built using a Retrieval-Augmented 
 ## Project Structure
 ├── app.py # Main chatbot application
 ├── build_chroma.py # Vector database construction
+├── document_ingestion.py # Parsing documents into JSONL file
 ├── query_tender.py # Query interface for the chatbot
 ├── evaluate_bot.py # Automated evaluation pipeline
-├── parsed_documents.jsonl # Parsed tender data
-├── chatbot_eval_results_full.csv # Evaluation results
+
 
 
 ## Tech Stack
