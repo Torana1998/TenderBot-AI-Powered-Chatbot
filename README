@@ -1,0 +1,31 @@
+# TenderBot – AI Powered Chatbot
+
+TenderBot is an end-to-end AI-powered chatbot built using a Retrieval-Augmented Generation (RAG) architecture to enable semantic querying of tender documents. The system ingests tender data, builds a vector database for efficient retrieval, and uses a large language model to generate accurate, context-aware responses.
+
+## Key Features
+- 📄 Parsing and ingestion of tender documents
+- 🔎 Semantic search using vector embeddings (ChromaDB)
+- 🤖 LLM-powered question answering
+- 📊 Automated evaluation pipeline for response quality
+- 🧪 Benchmarking against predefined question–answer pairs
+
+## Project Structure
+├── app.py # Main chatbot application
+├── build_chroma.py # Vector database construction
+├── query_tender.py # Query interface for the chatbot
+├── evaluate_bot.py # Automated evaluation pipeline
+├── parsed_documents.jsonl # Parsed tender data
+├── chatbot_eval_results_full.csv # Evaluation results
+
+
+## Tech Stack
+- Python
+- ChromaDB
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+
+## Use Case
+Designed for automating the analysis and querying of complex tender documents, reducing manual effort and improving information retrieval accuracy.
+
+## Author
+**Torana**
